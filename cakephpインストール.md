@@ -7,4 +7,5 @@ composer self-update
 yum install --enablerepo=remi php-intl
 
 
+composer install
 composer create-project --prefer-dist cakephp/app
